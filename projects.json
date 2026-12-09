@@ -147,6 +147,21 @@
     }
   },
   {
+    "name": "Quotient",
+    "category": "web",
+    "summary": "A free IQ test: 30 questions across five kinds of reasoning and the full result right away. No account, no ads, no paywall, and no database behind it.",
+    "url": "https://www.quotienttest.com/",
+    "linkLabel": "Visit quotienttest.com",
+    "article": "quotient-free-iq-test-no-paywall.html",
+    "image": "images/quotient/homepage.webp",
+    "translations": {
+      "cs": {
+        "summary": "IQ test zdarma: 30 otázek z pěti druhů uvažování a celý výsledek hned po dokončení. Bez účtu, bez reklam, bez placení a bez databáze v pozadí.",
+        "linkLabel": "Navštívit quotienttest.com"
+      }
+    }
+  },
+  {
     "name": "Old School Games",
     "category": "web",
     "summary": "Classic MS-DOS games playable in the browser, built with old-school web technologies around DOSBox.",
