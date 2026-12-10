@@ -209,7 +209,7 @@
     "name": "Quizzy",
     "category": "web",
     "summary": "A quiz website that went from idea to production in two hours with an AI agent.",
-    "url": "https://quizzy-eight-khaki.vercel.app/",
+    "url": "https://www.quizzy.day/",
     "linkLabel": "Open Quizzy",
     "source": "https://github.com/RobertLib/quizzy",
     "article": "quiz-website-in-2-hours.html",
