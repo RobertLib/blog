@@ -1,5 +1,22 @@
 [
   {
+    "name": "Wenceslas: Legends of Bohemia",
+    "category": "games",
+    "featured": true,
+    "summary": "A story-driven match-3 RPG in tenth-century Bohemia, told from the oldest legends of Saint Wenceslas, with a 90-page Chronicle on what is history and what is legend.",
+    "platforms": "iPhone · iPad",
+    "url": "https://apps.apple.com/us/app/wenceslas-match-3-puzzle-rpg/id6843478658",
+    "linkLabel": "App Store",
+    "article": "wenceslas-legends-of-bohemia-match-3-rpg.html",
+    "image": "images/wenceslas/cover.webp",
+    "translations": {
+      "cs": {
+        "name": "Václav: Legendy české země",
+        "summary": "Příběhové RPG se souboji tři v řadě v Čechách 10. století podle nejstarších legend o svatém Václavu, s devadesátistránkovou Kronikou o tom, co jsou dějiny a co legenda."
+      }
+    }
+  },
+  {
     "name": "Sands of Saqqara",
     "category": "games",
     "featured": true,
