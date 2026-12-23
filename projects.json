@@ -1,5 +1,24 @@
 [
   {
+    "name": "The Good Soldier Švejk",
+    "category": "games",
+    "featured": true,
+    "summary": "Jaroslav Hašek's whole novel as a point-and-click adventure in the style of the old LucasArts games: 27 chapters and 114 places, drawn and played entirely by C code.",
+    "platforms": "Browser · Windows · macOS · Linux",
+    "url": "https://roblib.itch.io/good-soldier-svejk",
+    "linkLabel": "Play free on itch.io",
+    "article": "good-soldier-svejk-lucasarts-style-adventure.html",
+    "image": "images/svejk/cover.webp",
+    "translations": {
+      "cs": {
+        "name": "Osudy dobrého vojáka Švejka",
+        "summary": "Celý román Jaroslava Haška jako point-and-click adventura ve stylu starých her od LucasArts: 27 kapitol a 114 míst, všechno nakreslené i zahrané kódem v C.",
+        "platforms": "Prohlížeč · Windows · macOS · Linux",
+        "linkLabel": "Hrát zdarma na itch.io"
+      }
+    }
+  },
+  {
     "name": "Wenceslas: Legends of Bohemia",
     "category": "games",
     "featured": true,

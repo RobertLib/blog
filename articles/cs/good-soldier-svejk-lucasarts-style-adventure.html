@@ -1,0 +1,358 @@
+<!-- title: Švejk: Haškův román jako adventura ve stylu LucasArts -->
+<!-- date: 2026-12-23 -->
+<!-- description: Švejk je moje pocta Jaroslavu Haškovi: celý román jako point-and-click adventura ve stylu Monkey Island. Zdarma v prohlížeči, v C a bez datových souborů. -->
+<!-- image: images/svejk/cover.webp -->
+<!-- tags: Games, C, WebAssembly -->
+
+<p>
+  Na itch.io jsem vydal novou hru:
+  <a href="https://roblib.itch.io/good-soldier-svejk" target="_blank" rel="noopener"
+    >Osudy dobrého vojáka Švejka</a
+  >, point-and-click adventuru v duchu starých her od LucasArts. Je to moje
+  pocta Jaroslavu Haškovi. Jeho román mám moc rád, četl jsem ho mnohokrát
+  a myslím si, že patří k českým dílům, která nejlíp vystihují naši povahu.
+  A hlavně je opravdu nesmírně vtipný.
+</p>
+
+<p>
+  Hra je zdarma a dá se hrát přímo v prohlížeči. Stáhnout se dá i pro
+  Windows, macOS a Linux a mluví česky a anglicky.
+</p>
+
+<figure
+  class="embed"
+  data-embed="https://itch.io/embed-upload/21720942?color=000000"
+  data-embed-ratio="960 / 630"
+  data-embed-title="Osudy dobrého vojáka Švejka"
+  data-embed-label="Spustit Švejka"
+  data-embed-touch-note="Vyžaduje počítač s myší nebo klávesnicí"
+>
+  <div class="embed__stage">
+    <a href="https://roblib.itch.io/good-soldier-svejk" target="_blank" rel="noopener">
+      <img src="images/svejk/title-cs.webp" alt="Titulní obrazovka hry v pixel artu: Švejk v uniformě s dýmkou a pejskem na nábřeží, za ním Karlův most a Pražský hrad, vpravo nabídka Nová hra, Pokračovat, Nahrát hru, Kapitoly, Nastavení" />
+    </a>
+  </div>
+  <figcaption>Hru spustíte kliknutím na obrázek. Pak do ní ještě jednou klikněte, aby slyšela klávesnici a pustila hudbu. Můžete ji také <a href="https://roblib.itch.io/good-soldier-svejk" target="_blank" rel="noopener">otevřít na itch.io</a>.</figcaption>
+</figure>
+
+<h2>Pirát, novinář a obchodník se psy</h2>
+
+<p>
+  Haškův humor mi vždycky připadal podobný hrám od LucasArts, tehdy ještě
+  Lucasfilm Games. Guybrush Threepwood z <em>The Secret of Monkey Island</em>
+  se chce stát pirátem a nikdo ho nebere vážně. Zak McKracken píše do
+  bulvárního plátku a přijde na to, že mimozemšťané přes telefonní síť
+  ohlupují lidstvo. A Josef Švejk prodává psy s padělanými rodokmeny, má
+  úředně potvrzeno, že je blb, a zrovna mu začíná světová válka.
+</p>
+
+<p>
+  Je to stejný druh humoru, absurdní a plný paradoxů. Hrdinu mají ostatní za
+  blba a on se na svět dívá trochu očima puberťáka. Všechno kolem něj je
+  praštěné a prdlé a on se s tím musí vypořádat po svém. Většinou tak, že si
+  ze všeho dělá legraci a nic nebere vážně.
+</p>
+
+<p>
+  Tak mě napadlo dát to dohromady: vzít Švejka a udělat z něj hru, která
+  vypadá a hraje se jako <em>Monkey Island</em> nebo <em>Zak McKracken</em>.
+</p>
+
+<figure>
+  <img
+    src="images/svejk/chalice-cs.webp"
+    alt="Hospoda U Kalicha: Švejk sedí u stolu s tajným policistou Bretschneiderem, za výčepem stojí hostinský Palivec. Dole čtyři odpovědi: Tak nám zabili Ferdinanda; Válka bude, uvidíte; Mně je líto císaře pána; Zatím už nic neříkat"
+  />
+  <figcaption>U Kalicha s civilním strážníkem Bretschneiderem. Kam tenhle rozhovor vede, asi víte.</figcaption>
+</figure>
+
+<h2>Legrace jako obrana</h2>
+
+<p>
+  Ve Švejkovi je to ale přece jen filozofičtější. Guybrush se při nejhorším
+  ztrapní. Švejk si dělá legraci ve světě, kde vás za jednu větu u piva
+  zavřou pro velezradu a kde generál nejdřív věší a paragraf hledá až potom.
+</p>
+
+<p>
+  Hašek takový svět dobře znal. V mládí byl anarchista, redigoval anarchistický
+  časopis a krátce kvůli tomu seděl. Z redakce <em>Světa zvířat</em> ho
+  vyhodili, protože psal články o zvířatech, která si sám vymyslel. V roce
+  1911 založil v hospodě Stranu mírného pokroku v mezích zákona
+  a kandidoval za ni ve volbách, aby zesměšnil tehdejší politiku. A v roce
+  1915 narukoval v Českých Budějovicích k 91. pluku a odjel s ním na
+  haličskou frontu, tedy tam, kam pak poslal i Švejka.
+</p>
+
+<p>
+  Legraci si dělal ze všeho, i sám ze sebe. Myslím si ale, že to byla hlavně
+  obrana proti světu, kterému se vysmíval. S císařstvím, které má armádu,
+  soudy, policii a blázinec, se hádat nedá, protože na hádku má připravený
+  paragraf. Neví si ale rady s člověkem, který se vším nadšeně souhlasí
+  a každý rozkaz splní do písmene. Švejk neodmlouvá. Poslušně hlásí, usměje
+  se a udělá přesně to, co po něm chtějí. Teprve na tom je vidět, jaká to
+  byla pitomost, a za blba je najednou ten, kdo rozkaz vydal.
+</p>
+
+<p>
+  V tom je pro mě ten největší paradox. Švejk nic nebere vážně, a právě tím
+  říká něco hodně vážného: můžou vám vzít svobodu, kalhoty, a nakonec
+  i život, ale nemůžou vás donutit, abyste ten jejich cirkus brali vážně.
+  A jestli je Švejk opravdu blb, nebo je ze všech nejchytřejší, to Hašek
+  nikdy neprozradil. Neprozradí to ani hra.
+</p>
+
+<h2>Rozumné odpovědi jsou podezřelé</h2>
+
+<p>
+  Adventura se na tohle hodí skvěle. Kdo hrál staré hry od LucasArts, je
+  zvyklý, že rozumné řešení nefunguje a že má zkusit to praštěné. Ve Švejkovi
+  z toho je pravidlo: rozumný nápad hra s vtipem odmítne a projde ten
+  švejkovský.
+</p>
+
+<p>
+  Hned první úkol je prodat psa. Pan rada si objednal čistokrevného stájového
+  pinče a vy máte doma voříška s jedním bílým uchem, krém na boty a šuplík
+  plný prázdných rodokmenů. Ten rodokmen si sami vyplníte. Otec může být třeba
+  „neznámý, ale nejspíš hrabě“ a matka „dáma, která si nepřála být
+  jmenována“.
+</p>
+
+<p>
+  Ještě líp je to vidět u soudních lékařů, kteří mají rozhodnout, jestli je
+  Švejk blb. Zeptají se, jestli je rádium těžší než olovo. Když odpovíte
+  správně, že těžší je olovo, předseda komise znejistí: „Správně. Hm!
+  Správně. To je velice podezřelé.“ A když jste moc rozumní, nechá si
+  podezřelé otázky zopakovat:
+</p>
+
+<blockquote>
+  <p>
+    Nejsem spokojen. Takhle blb neodpovídá. Budeme to muset projít znovu.
+  </p>
+</blockquote>
+
+<p>
+  Projdete, teprve až budete odpovídat jako úřední blb. Na otázku, kolik je
+  12 897 krát 13 863, je tedy správná odpověď 729, bez mrknutí oka.
+</p>
+
+<figure>
+  <img
+    src="images/svejk/commission-cs.webp"
+    alt="Švejk stojí před třemi soudními lékaři u zeleného stolu s lebkou, nad nimi visí obraz císaře pána. Dole dvě odpovědi: 729, nebo Na to bych prosím potřeboval tužku a čtvrt hodiny"
+  />
+  <figcaption>Kolik je 12 897 krát 13 863? Jedna z odpovědí je rozumná, a tedy špatná.</figcaption>
+</figure>
+
+<p>
+  A pak je tu budějovická anabáze. Máte mapu jižních Čech, stojíte v Táboře
+  a potřebujete dojít do Budějovic. Švejk si cestu hledá podle ukazatelů
+  a podle toho, co mu poradí místní, a s naprostým klidem jde na druhou
+  stranu. „Všechny cesty vedou do Budějovic. To je jako s tím Římem, jenom je
+  to blíž.“
+</p>
+
+<figure>
+  <img
+    src="images/svejk/anabasis-cs.webp"
+    alt="Kreslená mapa jižních Čech s nápisem Anabaze J. Švejka, 1915: červená tečkovaná trasa vede z Tábora přes Milevsko, Květov a Vráž na západ k Horažďovicům, zatímco Budějovice leží vpravo dole"
+  />
+  <figcaption>Budějovice jsou vpravo dole. Švejk je vlevo. Měřítko mapy je v dýmkách.</figcaption>
+</figure>
+
+<h2>Celý román, kapitolu po kapitole</h2>
+
+<p>
+  Hra prochází celou knihu. Má 27 kapitol ve čtyřech dílech, rozdělených
+  přesně tak, jak je rozdělil Hašek, a k tomu úvod a doslov. Dohromady je to
+  114 míst: Švejkův byt, Kalich, policejní ředitelství, blázinec, garnizón,
+  vojenský vlak přes Uhry a nakonec haličská fronta. Potkáte Palivce,
+  feldkuráta Katze, nadporučíka Lukáše, věčně hladového Balouna i poručíka
+  Duba. Když budete číst každou repliku, zabere vám to asi dvanáct hodin.
+</p>
+
+<figure>
+  <img
+    src="images/svejk/chapel.webp"
+    alt="Kaple garnizónu: vězni v bílých podvlékačkách sedí v lavicích, u oltáře stojí polní kurát Katz, po straně hlídají dozorci"
+  />
+  <figcaption>Kázání polního kuráta Katze v garnizónu. Vězňům vzali šaty, aby neutekli.</figcaption>
+</figure>
+
+<p>
+  Tři krátké akční scény hru trochu oživí. Ministrujete při polní mši,
+  vyprávíte historku ve vlakovém kupé a jdete s četníkem po zledovatělé cestě
+  do Písku. Koho nebaví, ten je přeskočí klávesou Esc.
+</p>
+
+<figure>
+  <img
+    src="images/svejk/dream.webp"
+    alt="Sen kadeta Bieglera: na oblacích stojí brána s nápisem Hauptquartier, závora a strážní budka, andělé mají vojenské čepice a pušky a v záři sedí Bůh v generálské čepici u telefonu"
+  />
+  <figcaption>Sen kadeta Bieglera. I nebe má hlavní štáb.</figcaption>
+</figure>
+
+<p>
+  Hašek román nedokončil. Ke konci už nemohl psát, tak ho diktoval, a v lednu
+  1923 v Lipnici zemřel. Kde končí kniha, tam končí i hra, až na jednu
+  schůzku, kterou bylo potřeba dodržet: po válce v šest hodin večer
+  u Kalicha.
+</p>
+
+<h2>Haškova čeština a čtyři pády</h2>
+
+<p>
+  Zdrojové texty hry jsou anglicky, česká verze ale není jejich překlad. Všude,
+  kde replika pochází z románu, mluví postavy Haškovými vlastními slovy, a co
+  jsem musel přidat kvůli hádankám, je napsané stejným hlasem. Anglický text
+  je zase původní a nevychází z žádného vydaného překladu. A obrázky schválně
+  nenapodobují Josefa Ladu ani film.
+</p>
+
+<p>
+  Čeština si navíc vyžádala věc, kterou anglické adventury nikdy řešit
+  nemusely. Hra skládá věty ze slovesa a věcí, na které kliknete.
+  V angličtině stačí slova položit vedle sebe, v češtině se musí skloňovat.
+  Každá věc a každá postava má proto ve slovníku čtyři tvary, třeba <em>pes,
+  psa, psovi, psem</em>, a hra z nich poskládá „Dej rodokmen panu radovi“ nebo
+  „Mluv s paní Müllerovou“. Sama si také vybere, jestli napsat <em>k</em>,
+  nebo <em>ke</em>. Všech textů je ve slovníku skoro patnáct tisíc.
+</p>
+
+<h2>Devět sloves a 320 × 200 pixelů</h2>
+
+<p>
+  Ovládání je klasika: dole panel s devíti slovesy, vedle inventář, nahoře
+  scéna. Celé je to v rozlišení 320 × 200 pixelů. A podobně jako
+  v <em>Monkey Island</em> se tu nemusíte bát, že umřete nebo že se někde
+  nadobro zaseknete. Ať uděláte cokoli, kapitola se dá vždycky dokončit.
+</p>
+
+<p>
+  Ani pixely není potřeba lovit. Když podržíte mezerník, hra ukáže, co se dá
+  použít, s kým mluvit a kudy odejít. A když si nevíte rady, prohlédněte si
+  Švejka. Řekne vám, co si o své situaci myslí, a většinou v tom bude rada.
+</p>
+
+<h2>Jeden program, žádné obrázky</h2>
+
+<p>
+  Švejk je napsaný v C nad knihovnou SDL3, bez herního enginu a bez dalších
+  knihoven. Stejně jako
+  <a href="chuck-stealth-platformer-600-kilobytes.html">Chuck</a> nemá žádné
+  datové soubory. Všech 114 míst, každou rekvizitu i každou postavu kreslí
+  kód bod po bodu, s paletou necelé stovky barev. Je to přes 90 tisíc řádků
+  C. Samotný engine z toho má asi deset tisíc, většinu zabírají jednotlivé
+  kapitoly.
+</p>
+
+<p>
+  Postavy kreslí jedna společná rutina podle krátkého popisu. Takhle vypadá
+  hostinský Palivec:
+</p>
+
+<pre><code>const CharSpec CS_PALIVEC = {
+    .build = 10, .hair = HAIR_SIDES, .hair_c = C_BROWN2,
+    .mustache = MUST_WALRUS, .nose = NOSE_BIG, .red_nose = true, .brows = BROW_ANGRY,
+    .top = TOP_VEST, .top_c = C_BROWN3, .shirt_c = C_CREAM, .buttons = true,
+    .apron = true, .apron_c = C_GREY6,
+    .bottom = BOT_TROUSERS, .bottom_c = C_GREY2, .shoe_c = C_BROWN1,
+};</code></pre>
+
+<p>
+  Mroží knír, velký červený nos, naštvané obočí a zástěra. Pohled zepředu,
+  z profilu i zezadu, chůzi a sezení už si z toho hra odvodí sama.
+</p>
+
+<figure>
+  <img
+    src="images/svejk/cast.webp"
+    alt="Přehled postav ze hry, každá zepředu, z profilu a zezadu: Švejk, paní Müllerová, Palivec, paní Palivcová, Bretschneider, Lukáš, Vaněk, Baloun, Marek, Vodička, Ságner, Biegler, Chodounský, Jurajda a Schröder"
+  />
+  <figcaption>Část obsazení, jak ho vykreslí vývojářský nástroj zabudovaný ve hře.</figcaption>
+</figure>
+
+<p>
+  Hudba je na tom podobně. Šestnáct skladeb ve stylu české dechovky, od polky
+  přes pochod a valčík až po čardáš, je ve zdrojáku zapsaných jako řádky not
+  a malý syntezátor je hraje na klarinet, trubku, akordeon a tubu.
+</p>
+
+<p>
+  Scény se píšou jako obyčejný kód, který jde shora dolů. Takhle, trochu
+  zkráceně, pan rada kupuje psa:
+</p>
+
+<pre><code>say(a, "But why does he look at me like that?");
+ego_say("That's breeding, sir. A pure-bred dog looks down on everybody.");
+...
+take_item("p1c1_pinscher");
+take_item("p1c1_pedigree");
+sfx(SFX_COIN);
+give_item("p1c1_crowns");
+say(a, "Come, Baron!");
+sfx(SFX_BARK);
+walk(a, -30, 112);</code></pre>
+
+<p>
+  Funkce <code>say</code> skončí, až postava domluví, a <code>walk</code>, až
+  dojde. Aby se u toho hra nezastavila, běží scéna ve vlastním vlákně, které
+  se s hlavním programem střídá každý snímek. Prohlížeč na itch.io ale vlákna
+  se sdílenou pamětí běžně nedovolí, takže webová verze používá místo nich
+  korutiny z Emscriptenu. Samotné scény se kvůli tomu měnit nemusely.
+</p>
+
+<p>
+  A protože má hra na dvanáct hodin spoustu míst, kde se může něco rozbít,
+  umí se dohrát sama. Každá kapitola má svůj průchod, který test projde
+  v češtině i v angličtině. Hlídá přitom i to, jestli se na každou věc,
+  kterou použije, dá opravdu ukázat myší a jestli ji nezakrývá něco jiného.
+</p>
+
+<p>
+  Výsledek je malý. Verze ke stažení mají mezi 3,4 a 5,9 MB a v prohlížeči se
+  stáhne asi 2,4 MB. To je celý Švejk i s hudbou a oběma jazyky.
+</p>
+
+<h2>Zahrajte si Švejka</h2>
+
+<p>
+  V prohlížeči stačí hru spustit a kliknout do ní. Hrát jde myší i jenom na
+  klávesnici, na telefony a tablety ale není. Verze pro Windows, macOS a Linux
+  jsou na itch.io za cenu, jakou si určíte sami, takže klidně zdarma. Hra se
+  sama ukládá po každé akci.
+</p>
+
+<p>
+  Pár rad: prohlížejte si všechno, u leckteré věci čeká vtip; když nevíte
+  jak dál, zeptejte se Švejka; a před soudními lékaři hlavně neodpovídejte
+  rozumně.
+</p>
+
+<p>
+  Budu moc rád, když si
+  <a href="https://roblib.itch.io/good-soldier-svejk" target="_blank" rel="noopener"
+    >Švejka zahrajete na itch.io</a
+  >
+  a napíšete mi, jak se vám líbil. Jestli znáte román skoro nazpaměť, budete
+  mít výhodu. A jestli jste ho ještě nečetli, třeba vás k němu hra přivede.
+</p>
+
+<h2>Závěrem</h2>
+
+<p>
+  Hašek začíná román větou „Veliká doba žádá velké lidi“. Na konci hry jsem si
+  k tomu dovolil dodat, že veliké doby nesli na bedrech většinou malí lidé,
+  kterých se nikdo neptal, jestli o ně stojí. A že je nesli tak, jako se nese
+  skříň do pátého patra: „trochu při tom bručeli, vypravovali historky a na
+  každém odpočívadle se zastavili na pivo“.
+</p>
+
+<p>
+  Přesně takhle si představuju Švejka. A trochu i nás všechny.
+</p>
+
+<p>Díky za přečtení. Poslušně hlásím, že je to všechno.</p>

@@ -1,0 +1,372 @@
+<!-- title: The Good Soldier Švejk as a LucasArts-Style Adventure -->
+<!-- date: 2026-12-23 -->
+<!-- description: My tribute to Jaroslav Hašek: his whole novel as a point-and-click adventure in the style of Monkey Island. Free in the browser, in C, with no data files. -->
+<!-- image: images/svejk/cover.webp -->
+<!-- tags: Games, C, WebAssembly -->
+
+<p>
+  I have released a new game on itch.io:
+  <a href="https://roblib.itch.io/good-soldier-svejk" target="_blank" rel="noopener"
+    >The Good Soldier Švejk</a
+  >, a point-and-click adventure in the spirit of the old LucasArts games. It
+  is my tribute to the Czech writer Jaroslav Hašek. I love his novel and have
+  read it many times. I think it is one of the Czech books that capture our
+  national character best. And above all, it is incredibly funny.
+</p>
+
+<p>
+  The game is free and you can play it right in your browser. You can also
+  download it for Windows, macOS and Linux, and it speaks English and Czech.
+</p>
+
+<figure
+  class="embed"
+  data-embed="https://itch.io/embed-upload/21720942?color=000000"
+  data-embed-ratio="960 / 630"
+  data-embed-title="The Good Soldier Švejk"
+  data-embed-touch-note="Needs a computer with a mouse or keyboard"
+>
+  <div class="embed__stage">
+    <a href="https://roblib.itch.io/good-soldier-svejk" target="_blank" rel="noopener">
+      <img src="images/svejk/title-en.webp" alt="The title screen in pixel art: Švejk in uniform with his pipe and a small dog on the embankment, Charles Bridge and Prague Castle behind him, and a menu with New Game, Continue, Load Game, Chapters and Options" />
+    </a>
+  </div>
+  <figcaption>Click the picture to play, then click the game once so that it hears the keyboard and starts the music. You can also <a href="https://roblib.itch.io/good-soldier-svejk" target="_blank" rel="noopener">open it on itch.io</a>.</figcaption>
+</figure>
+
+<h2>A Pirate, a Reporter and a Dog Dealer</h2>
+
+<p>
+  Hašek's humor has always reminded me of the games from LucasArts, or
+  Lucasfilm Games as it was called back then. Guybrush Threepwood from
+  <em>The Secret of Monkey Island</em> wants to be a pirate and nobody takes
+  him seriously. Zak McKracken writes for a tabloid and finds out that aliens
+  are making humanity stupid through the telephone network. And Josef Švejk
+  sells dogs with forged pedigrees, has it officially certified that he is an
+  idiot, and is just about to get a world war.
+</p>
+
+<p>
+  It is the same kind of humor, absurd and full of paradoxes. Everyone takes
+  the hero for a fool, and he looks at the world a bit like a teenager.
+  Everything around him is nuts, and he has to deal with it in his own way.
+  Mostly by making fun of it all and taking nothing seriously.
+</p>
+
+<p>
+  So I had the idea to put the two together: to take Švejk and turn him into a
+  game that looks and plays like <em>Monkey Island</em> or
+  <em>Zak McKracken</em>.
+</p>
+
+<figure>
+  <img
+    src="images/svejk/chalice-en.webp"
+    alt="The Chalice pub: Švejk sits at a table with the plainclothes policeman Bretschneider while the landlord Palivec stands behind the bar. Four answers below: So they've killed our Ferdinand; There's going to be a war, you'll see; I feel sorry for His Imperial Majesty; Say nothing more for the moment"
+  />
+  <figcaption>At The Chalice with Bretschneider of the state police. None of these answers will save you.</figcaption>
+</figure>
+
+<h2>Laughter as Self-Defense</h2>
+
+<p>
+  Švejk is more philosophical, though. The worst thing that happens to
+  Guybrush is that he embarrasses himself. Švejk makes his jokes in a world
+  where one sentence over a beer gets you locked up for high treason, and
+  where a general hangs people first and looks for the paragraph afterwards.
+</p>
+
+<p>
+  Hašek knew that world well. In his youth he was an anarchist, edited an
+  anarchist magazine and briefly went to jail for it. He was fired from the
+  magazine <em>Animal World</em> for writing articles about animals he had made
+  up. In 1911, in a pub, he founded the Party of Moderate Progress Within the
+  Bounds of the Law, and ran for parliament to ridicule the politics of the
+  day. And in 1915 he joined the 91st Regiment in České Budějovice and left
+  with it for the Galician front, which is where he later sent Švejk too.
+</p>
+
+<p>
+  He made fun of everything, himself included. But I think it was mainly a
+  defense against the world he was mocking. You can't argue with an empire that
+  has an army, courts, police and a lunatic asylum, because it has a paragraph
+  ready for people who argue. What it can't handle is a man who agrees
+  with everything enthusiastically and carries out every order to the letter.
+  Švejk never talks back. He humbly reports, smiles, and does exactly what he
+  was told. Only then can you see how stupid the order was, and suddenly the
+  idiot is the one who gave it.
+</p>
+
+<p>
+  For me, that is the biggest paradox of all. Švejk takes nothing seriously,
+  and that is exactly how he says something very serious: they can take your
+  freedom, your trousers and in the end your life, but they can't make you
+  take their circus seriously. And whether Švejk really is an idiot, or the
+  smartest of them all, Hašek never tells. Neither does the game.
+</p>
+
+<h2>Sensible Answers Are Suspicious</h2>
+
+<p>
+  An adventure game suits this perfectly. Anyone who has played the old
+  LucasArts games is used to the sensible solution not working, and to trying
+  the crazy one instead. In Švejk this is a rule: the game turns down the
+  sensible idea with a joke, and the Švejk-like one gets you through.
+</p>
+
+<p>
+  Your very first task is to sell a dog. A councillor has ordered a pure-bred
+  stable pinscher, and what you have at home is a mongrel with one white ear,
+  a tin of boot polish and a drawer full of blank pedigrees. You fill in the
+  pedigree yourself. The sire can be "unknown, but very likely a count".
+</p>
+
+<p>
+  It gets even better with the medical experts who are to decide whether Švejk
+  is an idiot. They ask him whether radium is heavier than lead. If you answer
+  correctly that lead is heavier, the chairman gets nervous: "Correct. Hm!
+  Correct. That is highly suspicious." And if you are too sensible, he has the
+  suspicious questions asked again:
+</p>
+
+<blockquote>
+  <p>
+    I am not satisfied. An idiot does not answer like that. We shall have to go
+    over it again.
+  </p>
+</blockquote>
+
+<p>
+  You only pass once you answer like a certified idiot. So when they ask how
+  much 12,897 times 13,863 is, the right answer is 729, without batting an
+  eyelid.
+</p>
+
+<figure>
+  <img
+    src="images/svejk/commission-en.webp"
+    alt="Švejk stands before three medical experts at a green table with a skull on it, under a portrait of the Emperor. Two answers below: Seven hundred and twenty-nine, or For that I'd want a pencil, sir, and a quarter of an hour"
+  />
+  <figcaption>How much is 12,897 times 13,863? One of the answers is sensible, and therefore wrong.</figcaption>
+</figure>
+
+<p>
+  And then there is the Budějovice anabasis. You have a map of South Bohemia,
+  you are standing in Tábor, and you need to get to Budějovice. Švejk finds his
+  way by signposts and by what the locals tell him, and calmly walks off in the
+  other direction. After all, as the narrator puts it, all roads lead to
+  České Budějovice.
+</p>
+
+<figure>
+  <img
+    src="images/svejk/anabasis-en.webp"
+    alt="A drawn map of South Bohemia titled The Anabasis of J. Švejk, 1915: a red dotted route leads from Tábor through Milevsko, Květov and Vráž west towards Horažďovice, while Budějovice lies at the bottom right"
+  />
+  <figcaption>Budějovice is at the bottom right. Švejk is on the left. The scale of the map is in pipes.</figcaption>
+</figure>
+
+<h2>The Whole Novel, Chapter by Chapter</h2>
+
+<p>
+  The game goes through the entire book. It has 27 chapters in four parts,
+  divided exactly as Hašek divided them, plus a prologue and an epilogue. That
+  makes 114 places in all: Švejk's lodgings, The Chalice, police headquarters,
+  the lunatic asylum, the garrison jail, the troop train across Hungary and
+  finally the Galician front. You will meet Palivec the landlord, Chaplain
+  Katz, Lieutenant Lukáš, the always hungry Baloun and Lieutenant Dub. If you
+  read every line, it takes about twelve hours.
+</p>
+
+<figure>
+  <img
+    src="images/svejk/chapel.webp"
+    alt="The chapel of the garrison jail: prisoners in white underwear sit in the pews, Chaplain Katz stands at the altar, and warders keep watch at the side"
+  />
+  <figcaption>Chaplain Katz preaches at the garrison jail. The prisoners' clothes were taken away so that they wouldn't escape.</figcaption>
+</figure>
+
+<p>
+  Three short action scenes liven things up. You serve at a field Mass, tell a
+  story in a train compartment, and walk an icy road to Písek with a gendarme.
+  If that's not for you, Esc skips them.
+</p>
+
+<figure>
+  <img
+    src="images/svejk/dream.webp"
+    alt="Cadet Biegler's dream: a gate marked Hauptquartier stands on the clouds with a barrier and a sentry box, angels wear army caps and carry rifles, and God sits in a blaze of light in a general's cap next to a telephone"
+  />
+  <figcaption>Cadet Biegler's dream. Even heaven has a headquarters.</figcaption>
+</figure>
+
+<p>
+  Hašek never finished the novel. Towards the end he could no longer write, so
+  he dictated it, and he died in Lipnice in January 1923. Where the book ends,
+  the game ends too, except for one appointment that had to be kept: after the
+  war, at six o'clock in the evening, at The Chalice.
+</p>
+
+<h2>Hašek's Czech and Four Grammatical Cases</h2>
+
+<p>
+  The source texts of the game are in English, but the Czech version is not a
+  translation of them. Wherever a line comes from the novel, the characters
+  speak Hašek's own words, and what I had to add for the puzzles is written in
+  the same voice. The English text is original and doesn't come from any
+  published translation. The pictures deliberately don't imitate Josef Lada's
+  famous illustrations or the films either.
+</p>
+
+<p>
+  Czech also needed something that English adventure games never had to deal
+  with. The game builds sentences from a verb and the things you click. In
+  English you just put the words next to each other, but in Czech they have to
+  be declined. So every thing and every character has four forms in the
+  dictionary, for example <em>pes, psa, psovi, psem</em> for a dog, and the
+  game puts together a correct "Give the pedigree to the councillor" or "Talk
+  to Mrs Müller". It even picks the right form of the preposition. The
+  dictionary holds almost fifteen thousand texts.
+</p>
+
+<h2>Nine Verbs and 320 × 200 Pixels</h2>
+
+<p>
+  The controls are classic: a panel with nine verbs at the bottom, an inventory
+  next to it, and the scene above. All of it runs at 320 × 200 pixels. And much
+  like in <em>Monkey Island</em>, you don't have to worry about dying or
+  getting stuck for good. Whatever you do, the chapter can always be finished.
+</p>
+
+<p>
+  There is no pixel hunting either. Hold the space bar and the game shows you
+  what you can use, who you can talk to and where you can leave. And if you
+  don't know what to do, look at Švejk. He tells you what he makes of his
+  situation, and there is usually a hint in it.
+</p>
+
+<h2>One Program, No Images</h2>
+
+<p>
+  Švejk is written in C on top of SDL3, with no game engine and no other
+  libraries. Just like
+  <a href="chuck-stealth-platformer-600-kilobytes.html">Chuck</a>, it has no
+  data files. All 114 places, every prop and every character are drawn dot by
+  dot in code, with a palette of just under a hundred colors. It comes to more
+  than 90,000 lines of C. The engine itself is about ten thousand of them, and
+  most of the rest are the chapters.
+</p>
+
+<p>
+  One shared routine draws the characters from a short description. This is
+  Palivec, the landlord of The Chalice:
+</p>
+
+<pre><code>const CharSpec CS_PALIVEC = {
+    .build = 10, .hair = HAIR_SIDES, .hair_c = C_BROWN2,
+    .mustache = MUST_WALRUS, .nose = NOSE_BIG, .red_nose = true, .brows = BROW_ANGRY,
+    .top = TOP_VEST, .top_c = C_BROWN3, .shirt_c = C_CREAM, .buttons = true,
+    .apron = true, .apron_c = C_GREY6,
+    .bottom = BOT_TROUSERS, .bottom_c = C_GREY2, .shoe_c = C_BROWN1,
+};</code></pre>
+
+<p>
+  A walrus mustache, a big red nose, angry eyebrows and an apron. The game
+  works out the front, side and back views, the walking and the sitting on its
+  own.
+</p>
+
+<figure>
+  <img
+    src="images/svejk/cast.webp"
+    alt="A sheet of characters from the game, each from the front, the side and the back: Švejk, Mrs Müller, Palivec, Mrs Palivec, Bretschneider, Lukáš, Vaněk, Baloun, Marek, Vodička, Ságner, Biegler, Chodounský, Jurajda and Schröder"
+  />
+  <figcaption>Part of the cast, as drawn by a developer tool built into the game.</figcaption>
+</figure>
+
+<p>
+  The music works in a similar way. Sixteen tunes in the style of a Bohemian
+  brass band, from a polka through a march and a waltz to a csárdás, are
+  written in the source code as lines of notes, and a small synthesizer plays
+  them on clarinet, trumpet, accordion and tuba.
+</p>
+
+<p>
+  Scenes are written as ordinary code that runs from top to bottom. This is,
+  slightly shortened, how the councillor buys the dog:
+</p>
+
+<pre><code>say(a, "But why does he look at me like that?");
+ego_say("That's breeding, sir. A pure-bred dog looks down on everybody.");
+...
+take_item("p1c1_pinscher");
+take_item("p1c1_pedigree");
+sfx(SFX_COIN);
+give_item("p1c1_crowns");
+say(a, "Come, Baron!");
+sfx(SFX_BARK);
+walk(a, -30, 112);</code></pre>
+
+<p>
+  The function <code>say</code> returns when the character has finished
+  speaking, and <code>walk</code> when they get there. To keep the game from
+  freezing in the meantime, a scene runs in its own thread, which takes turns
+  with the main program every frame. But the browser on itch.io doesn't allow
+  threads with shared memory by default, so the web version uses Emscripten's
+  coroutines instead. The scenes themselves didn't have to change.
+</p>
+
+<p>
+  And since a twelve-hour game has a lot of places where something can break,
+  it can play itself through. Every chapter has its own walkthrough, which a
+  test plays in both English and Czech. It also checks that everything it uses
+  can really be pointed at with the mouse and isn't hidden behind something
+  else.
+</p>
+
+<p>
+  The result is small. The downloads are between 3.4 and 5.9 MB, and the
+  browser fetches about 2.4 MB. That is the whole of Švejk, including the music
+  and both languages.
+</p>
+
+<h2>Play The Good Soldier Švejk</h2>
+
+<p>
+  In the browser, just start the game and click into it. You can play with a
+  mouse or with the keyboard alone, but it isn't made for phones and tablets.
+  The versions for Windows, macOS and Linux are name your own price on itch.io,
+  so they can be free as well. The game saves by itself after every action.
+</p>
+
+<p>
+  A few words of advice: look at everything, because many things have a joke
+  waiting; when you don't know what to do next, ask Švejk; and whatever you do,
+  don't give the medical experts sensible answers.
+</p>
+
+<p>
+  I'd be really happy if you
+  <a href="https://roblib.itch.io/good-soldier-svejk" target="_blank" rel="noopener"
+    >played Švejk on itch.io</a
+  >
+  and let me know how you liked it. You don't need to know the novel. And if you
+  haven't read it yet, maybe the game will lead you to it.
+</p>
+
+<h2>Final Thoughts</h2>
+
+<p>
+  Hašek opens his novel by saying that great times call for great men. At the
+  end of the game I took the liberty of adding that great times have mostly
+  been carried by small men, who were never asked whether they wanted them. And
+  that they carried them the way you carry a wardrobe up five flights of
+  stairs: "grumbling a little, telling stories, and stopping on every landing
+  for a beer".
+</p>
+
+<p>
+  That is exactly how I imagine Švejk. And, a little, all of us Czechs.
+</p>
+
+<p>Thank you for reading. Humbly report, that is all.</p>
